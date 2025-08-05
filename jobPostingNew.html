@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Posting Form</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="topbar navbar navbar-expand-lg navbar-light shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">Logo</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item mx-3"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#">Browse Jobs</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#">Post a Job</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#">How it works</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#">Pricing</a></li>
+                    <li class="nav-item mx-3"><a class="nav-link" href="#">FAQs</a></li>
+                </ul>
+                <div class="d-flex">
+                    <button class="btn btn-dark me-2 border-radius-xl">Login</button>
+                    <button class="btn bg-transparent">Register</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content container mt-5 mb-5">
+        <div class="container">
+            <h4 class="mb-3 mx-5">Job Posting Form</h4>
+        </div>
+        <form>
+            <div class="form-section">
+                <div class="form-title">Basic Information</div>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label class="form-label mb-4">Job Title<span class="text-danger">*</span></label>
+                        <input type="text" class="form-control mb-4" placeholder="Enter">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label mb-4">Company Name<span class="text-danger">*</span></label>
+                        <input type="text" class="form-control mb-4" placeholder="Enter">
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label mb-4">Department</label>
+                        <select class="form-select mb-4">
+                            <option selected disabled>Select Department</option>
+                            <option>Engineering</option>
+                            <option>Marketing</option>
+                            <option>Sales</option>
+                        </select>
+                    </div>
+                    <div class="col-md-12 mb-3">
+                        <label class="form-label">Work Type <span class="text-danger">*</span></label>
+                        <small class="Smallclass d-block mb-4">Choose how the work will be performed.</small>
+                        <div class="btn-group d-flex" role="group" aria-label="Work Type">
+                            <input type="radio" class="btn-check" name="workType" id="onSite" autocomplete="off"
+                                checked>
+                            <label class="btn btn-outline-dark flex-fill" for="onSite">On Site</label>
+
+                            <input type="radio" class="btn-check" name="workType" id="remote" autocomplete="off">
+                            <label class="btn btn-outline-dark flex-fill" for="remote">Remote</label>
+
+                            <input type="radio" class="btn-check" name="workType" id="hybrid" autocomplete="off">
+                            <label class="btn btn-outline-dark flex-fill" for="hybrid">Hybrid</label>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12 mb-4">
+                        <label class="form-label">Employment Type <span class="text-danger">*</span></label>
+                        <small class="Smallclass d-block mb-4">How will the candidate be hired?</small>
+                        <div class="btn-group d-flex mt-2" role="group" aria-label="Employment Type">
+                            <input type="radio" class="btn-check" name="employmentType" id="fullTime" autocomplete="off"
+                                checked>
+                            <label class="btn btn-outline-dark flex-fill" for="fullTime">Full Time</label>
+
+                            <input type="radio" class="btn-check" name="employmentType" id="contract"
+                                autocomplete="off">
+                            <label class="btn btn-outline-dark flex-fill" for="contract">Contract</label>
+
+                            <input type="radio" class="btn-check" name="employmentType" id="freelance"
+                                autocomplete="off">
+                            <label class="btn btn-outline-dark flex-fill" for="freelance">Freelance</label>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mb-4">
+                        <label class="form-label mb-4">Experience Level</label>
+                        <select class="form-select">
+                            <option selected>0 - 1 (Entry Level)</option>
+                            <option>2 - 5 (Mid Level)</option>
+                            <option>5+ (Senior Level)</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <div class="form-title">Location & Salary</div>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <label class="form-label mb-2">Country <span class="text-danger">*</span></label>
+                        <select class="form-select">
+                            <option value="IN" data-img="india.png" selected>India</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <label class="form-label mb-2">Work Location <span class="text-danger">*</span></label>
+                        <select class="form-select" required>
+                            <option value="" disabled selected>Select a city</option>
+                            <option>Ahmedabad</option>
+                            <option>Bangalore</option>
+                            <option>Bhopal</option>
+                            <option>Bhubaneswar</option>
+                            <option>Chandigarh</option>
+                            <option>Chennai</option>
+                            <option>Coimbatore</option>
+                            <option>Delhi</option>
+                            <option>Faridabad</option>
+                            <option>Ghaziabad</option>
+                            <option>Gurgaon</option>
+                            <option>Hyderabad</option>
+                            <option>Indore</option>
+                            <option>Jaipur</option>
+                            <option>Kanpur</option>
+                            <option>Kochi</option>
+                            <option>Kolkata</option>
+                            <option>Ludhiana</option>
+                            <option>Lucknow</option>
+                            <option>Madurai</option>
+                            <option>Mumbai</option>
+                            <option>Nagpur</option>
+                            <option>Nashik</option>
+                            <option>Noida</option>
+                            <option>Pune</option>
+                            <option>Patna</option>
+                            <option>Rajkot</option>
+                            <option>Ranchi</option>
+                            <option>Surat</option>
+                            <option>Thane</option>
+                            <option>Thiruvananthapuram</option>
+                            <option>Vadodara</option>
+                            <option>Varanasi</option>
+                            <option>Vijayawada</option>
+                            <option>Visakhapatnam</option>
+                        </select>
+                    </div>
+
+                </div>
+                <div class="row g-3 mt-3">
+                    <div class="col-md-4 mb-4">
+                        <label class="form-label">Currency</label>
+                        <select class="form-select">
+                            <option selected>INR (₹)</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <label class="form-label">Minimum Salary</label>
+                        <input type="number" class="form-control" placeholder="₹ 00.00">
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <label class="form-label">Maximum Salary</label>
+                        <input type="number" class="form-control" placeholder="₹ 00.00">
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input text-dark" type="checkbox" id="marketRate">
+                        <label class="form-check-label fw-semibold text-secondary" for="marketRate">
+                            Market Rate
+                        </label>
+                        <small class="Smallclass d-block">Mutually exclusive with manual salary.</small>
+                    </div>
+
+                    <div class="col-md-12 mb-4">
+                        <label class="form-label">Job Expiry <span class="text-danger">*</span></label>
+                        <small class="Smallclass d-block mb-4">How long should the job listing remain live?</small>
+                        <div class="btn-group d-flex" role="group" aria-label="Job Expiry">
+                            <input type="radio" class="btn-check" name="expiry" id="expiry15" autocomplete="off"
+                                checked>
+                            <label class="btn btn-outline-dark flex-fill" for="expiry15">15 days</label>
+
+                            <input type="radio" class="btn-check" name="expiry" id="expiry30" autocomplete="off">
+                            <label class="btn btn-outline-dark flex-fill" for="expiry30">30 days</label>
+
+                            <input type="radio" class="btn-check" name="expiry" id="expiry45" autocomplete="off">
+                            <label class="btn btn-outline-dark flex-fill" for="expiry45">45 days</label>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label mb-2">Number of Positions <span class="text-danger">*</span></label>
+                        <input type="number" class="form-control" placeholder="eg. 1,2,3">
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-section p-4 mb-4 shadow-sm">
+                <h5 class="mb-4 fw-semibold">Description & Skills</h5>
+
+                <div class="mb-3">
+                    <label class="form-label fw-medium">Job Description<span class="text-danger">*</span></label>
+                    <small class="d-block mb-2 text-muted">
+                        (Provide a detailed overview of the role, responsibilities, and expectations.)
+                        – (Click "Generate JD" to auto-fill a template.) Customize it further with formatting (bold,
+                        bullets, etc.)
+                    </small>
+
+                    <!-- Generate JD Button -->
+                    <div class="d-flex justify-content-end mb-2">
+                        <button class="btn btn-dark btn-sm" type="button" id="generateJD">Generate JD</button>
+                    </div>
+
+                    <!-- Toolbar -->
+                    <div class="bg-light border rounded-top px-2 py-1 mb-0 d-flex gap-2">
+                        <button class="btn btn-sm btn-light" type="button" onclick="format('bold')" title="Bold"><b>B</b></button>
+                        <button class="btn btn-sm btn-light" type="button" onclick="format('italic')" title="Italic"><i>I</i></button>
+                        <button class="btn btn-sm btn-light" type="button" onclick="format('underline')"
+                            title="Underline"><u>U</u></button>
+                        <button class="btn btn-sm btn-light" type="button" onclick="format('insertUnorderedList')"
+                            title="Bullet List">•</button>
+                        <button class="btn btn-sm btn-light" type="button" onclick="format('formatBlock', 'h5')"
+                            title="Heading">ab</button>
+                    </div>
+
+                    <!-- Editable Area -->
+                    <div id="jobDescription" class="border border-top-0 rounded-bottom p-3" contenteditable="true"
+                        style="min-height: 20px; background: #fff;"></div>
+                </div>
+                <div class="container mt-5">
+                    <div class="row g-3">
+                        <!-- Skills Section -->
+                        <div class="col-md-8">
+                            <label class="form-label fw-semibold">Key Skills Required <span
+                                    class="text-danger">*</span></label>
+                            <small class="d-block text-muted mb-2">
+                                (Select primary & secondary skills e.g., Java, React.js. Check mark to mark as primary)
+                            </small>
+
+                            <!-- Search Input -->
+                            <div class="input-group mb-2">
+                                <input type="text" class="form-control" id="skillInput" placeholder="Add your skills...">
+                                <button class="btn btn-outline-secondary" type="button"
+                                    onclick="addSkill()">Add</button>
+                            </div>
+
+                            <!-- Skills Display Area -->
+                            <div id="skillsContainer" class="d-flex flex-wrap gap-4"></div>
+                        </div>
+
+                        <!-- Experience Section -->
+                        <div class="col-md-4">
+                            <label class="form-label fw-semibold">Years of Experience <span
+                                    class="text-danger">*</span></label>
+                            <small class="d-block text-muted mb-2">(Choose range e.g., 3–5 years)</small>
+                            <select class="form-select">
+                                <option>0 - 2 (Entry-level)</option>
+                                <option selected>3 - 5 (Mid-level)</option>
+                                <option>5 - 8 (Senior-level)</option>
+                                <option>8+ (Expert)</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="form-footer d-flex justify-content-between">
+                <button type="button" class="btn btn-outline-secondary">Back</button>
+                <button type="submit" class="btn btn-black">Next</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const skillInput = document.getElementById("skillInput");
+        const skillsContainer = document.getElementById("skillsContainer");
+        let skills = [];
+
+        function addSkill() {
+            const name = skillInput.value.trim();
+            if (!name) return;
+
+            const exists = skills.some(s => s.name.toLowerCase() === name.toLowerCase());
+            if (exists) {
+                skillInput.value = "";
+                return;
+            }
+
+            skills.push({ name, primary: false });
+            skillInput.value = "";
+            renderSkills();
+        }
+
+        function togglePrimary(index) {
+            skills[index].primary = !skills[index].primary;
+            renderSkills();
+        }
+
+        function removeSkill(index) {
+            skills.splice(index, 1);
+            renderSkills();
+        }
+
+        function renderSkills() {
+            skillsContainer.innerHTML = "";
+            skills.forEach((skill, index) => {
+                const tag = document.createElement("div");
+                tag.className = "skill-pill position-relative";
+
+                tag.innerHTML = `
+        <i class="${skill.primary ? 'fas' : 'far'} fa-star text-dark" onclick="togglePrimary(${index})"></i>
+        <span>${skill.name}</span>
+        <div class="remove-skill" onclick="removeSkill(${index})"><i class="fas fa-times"></i></div>
+      `;
+                skillsContainer.appendChild(tag);
+            });
+        }
+    </script>
+
+    <script>
+        function format(command, value = null) {
+            document.execCommand(command, false, value);
+        }
+
+        document.getElementById('generateJD').addEventListener('click', () => {
+            document.getElementById('jobDescription').innerHTML = `
+      <strong>Job Summary:</strong><br>
+      We are looking for a highly skilled Full Stack Developer who is comfortable with both front-end and back-end programming. 
+      You will be responsible for developing and designing web applications, ensuring responsiveness and efficiency, and collaborating with cross-functional teams.
+      <br><br>
+      <strong>Responsibilities:</strong>
+      <ul>
+        <li>Develop front-end website architecture using HTML, CSS, and JavaScript frameworks like React or Angular</li>
+        <li>Design and develop robust backend logic using Node.js, Python, Java, or similar technologies</li>
+        <li>Work with databases like MySQL, PostgreSQL, or MongoDB</li>
+        <li>Create and consume RESTful and/or GraphQL APIs</li>
+        <li>Ensure cross-platform optimization and responsiveness</li>
+        <li>Collaborate with UI/UX designers, DevOps, and product managers</li>
+      </ul>
+    `;
+        });
+    </script>
+
+</body>
+
+</html>
